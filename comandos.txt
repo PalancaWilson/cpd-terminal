@@ -1,0 +1,17 @@
+# Arquivo de comandos para teste do CPD-Terminal
+# Linhas começando com # são comentários
+
+# Teste com valores pequenos (rápidos)
+./fibonacci 15
+./fibonacci 20
+./fibonacci 25
+
+# Teste com valores médios
+./fibonacci 1000
+./fibonacci 2000
+
+# Teste com valores maiores (demoram mais)
+./fibonacci 10000
+
+# Comando para terminar
+exit
